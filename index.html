@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <title>Week 2 Enhanced HTML5</title>
+        <body>
+            <h2>Ordered lists</h2>
+            <ol>
+                <li>Monday</li>
+                <li>Tuesday</li>
+                <li>Wednesday</li>
+            </ol>
+            <h2>Unordered Lists</h2>
+            <ul>
+                <li>Thursday</li>
+                <li>Friday</li>
+            </ul>
+            <!--listing terms and their descriptions,commonly used in FAQs-->
+            <h2>Definition Lists</h2> 
+            <dl>
+                <dt>HTML</dt>
+                <dd>Hyper Text Markup Language - a language for creating websites</dd>
+            </dl>
+            <!--A list within a list ; only for ordered and unordered lists ; great for menus and categorizing content-->
+            <h2>Nested Lists</h2>
+            <ol>
+                <li>Frontend Languages</li>
+                <ol>
+                    <li>HTML</li>
+                    <li>CSS</li>
+                    <li>JavaScript</li>
+            </ol>
+                <li>Backend Languages</li>
+                <ul>
+                    <li>Python</li>
+                    <li>Java</li>
+                    <li>PHP</li>
+                </ul>
+                <h2>Images</h2> <!--Adding an image with alt text and dimensions, attributes needed src and alt ; width and height for sizing-->
+                <img src ="https://images.pexels.com/photos/18306766/pexels-photo-18306766.jpeg" alt="an artist puppet" width="300" height="400">
+               <h2>Table</h2>
+                <table border="1" ><!---embeds table data and the details you want inside , head -->
+                       <thead>
+                        <tr><!--table rows-->
+                            <th>Name</th><!--Denotes an individual table header-->
+                            <th>Gender</th>
+                            <th>Country</th>
+                        </tr>
+
+                       </thead>
+                       <tbody>
+                        <tr>
+                            <td>Kimberly</td><!---data in each row-->
+                            <td>Female</td>   
+                            <td>Kenya</td>
+                        </tr>
+                        <tr>
+                            <td>Thatcher</td>
+                            <td>Female</td>
+                            <td>France</td>
+                        </tr>
+                        <tr> 
+                            <td>Jeremiah</td>
+                            <td>Male</td>
+                            <td>England</td>
+                        </tr>
+                       </tbody>
+                </table>
+                <h2>Embedding videos and audios</h2><!--Embedding a video with controls, autoplay, and loop attributes-->
+                <video width="400" height="300" controls>
+                    <!--source tag attributes gives you the location of video, type attributes defines the video type-->
+                    <source src="https://videos.pexels.com/video-files/32341133/13796983_2560_1440_60fps.mp4" type="video/mp4">
+                        <!--message-->Your browser does not support the video tag.
+                        </video>
+                        <audio>
+                            <source src="space-ambient-cinematic-music-377657.mp3" type="audio/mpeg">
+                            <!--message-->Your browser does not support the audio tag.
+                        </audio>
+                        <h2>Forms</h2><!--how to embbed a form on a web page, attributes; action( where your data will be transmitted to for further processing)and method(how the data is transmitted from the website to the final location)-->
+                        <form action="..." method="...">
+                            <!--common input types in a form-->
+                            <label for ="name"></label>Name:</label><!---guide a user on what is expected: for attr -links the label to input type-->
+                              <input type="text" id="name" name="name" placeholder="Enter your name"> <!--input type, name attr identifies the location, id attr is an unique identifier of a HTML element on an element webpage,placeholder attr is a piece of text that gives info to the input user -->
+                            <br /><br />
+                        
+                            <label for="email">Email:</label>
+                            <input type="email" id="email" name="email" placeholder="Enter your email here ...">
+                        </form>
+                            <br /><br />
+                            <label for="age">Age:</label>
+                            <input type="number" id="age" name="age" placeholder="Enter your age">
+                            <br /><br />
+                            <label for ="dob">dob:</label>
+                            <input type="dob" id="dob" name="dob">
+                            <br /><br />
+                            <label for="gender">Gender:</label>
+                            <input type="radio" id="gender" value="male">Male
+                            <input type="radio" id="gender" value="female">Female
+                            <br /><br />
+                            <label for ="cv">Upload CV:</label>
+                            <input type="file" id="cv" name="cv">
+                            <br /><br />
+                            <label for="bio">Bio:</label>
+                            <textarea name="bio" id="bio" cols="10" rows="10" placeholder="Write your bio here"></textarea>
+                            <br /><br />
+                            <input type="submit" value="submit"> <!--submit button to send the form data to the server-->
+            </body>
+    </head>
+</html>
